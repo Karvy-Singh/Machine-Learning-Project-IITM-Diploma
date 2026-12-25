@@ -1,6 +1,6 @@
 # Heavy Equipment Selling Price Prediction
 
-Kaggle competetion for the **IIT Madras Diploma in Data Science**, predicting equipment selling prices (`TargetValue`) from **138,701 training records** and generating predictions for **15,000 test records**. Evaluation metric: **RMSLE**. Modified version of original: https://www.kaggle.com/competitions/heavy-equipment-selling-price-prediction-challenge/overview
+Kaggle competetion for the **IIT Madras Diploma in Data Science**, predicting equipment selling prices (`TargetValue`) from **138,701 training records** and generating predictions for **15,000 test records**. Evaluation metric: **RMSLE**. Modified version of original: https://www.kaggle.com/competitions/bluebook-for-bulldozers/overview
 
 <img width="1254" height="958" alt="image" src="https://github.com/user-attachments/assets/3ca3b7d5-fabf-45ac-bf7e-2772be491fc9" />
 Leaderboard: 2.2% :( would have been 1% is only kaggle accepted the already running notebook before due date :sobs: 
